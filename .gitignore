@@ -1,0 +1,10 @@
+# Ignore a specific directory and its contents
+patent_jsons/
+
+# Ignore Python bytecode files
+__pycache__/
+
+# Ignore a specific directory created by some Python environments
+.venv/
+env/
+venv/
